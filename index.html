@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RZ Dicas — Recomendações Premium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="rz-dicas.png" alt="RZ Dicas" class="logo">
+        <p class="tagline">As melhores recomendações para você economizar e comprar certo!</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Recomendações selecionadas pra você</h1>
+      <p class="lead">Produtos escolhidos com critério para garantir qualidade e preço justo.</p>
+    </section>
+
+    <section id="products" class="products-grid" aria-live="polite">
+      <!-- Cards serão inseridos dinamicamente pelo script -->
+    </section>
+    <div class="view-list-wrap">
+      <a class="view-list-btn" href="https://mercadolivre.com/sec/21mYTxd" target="_blank" rel="noopener noreferrer">Ver Lista De Produtos Completa</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> RZ Dicas. Todos os direitos reservados.</p>
+      <div class="socials">
+        <a class="social-btn social-instagram" href="https://www.instagram.com/rz_dicas?igsh=YTd2eGQxOWZ3N3po" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="white" stroke-width="1.2" fill="none" opacity="0.18"/>
+            <circle cx="12" cy="12" r="3" stroke="white" stroke-width="1.2" fill="none" opacity="0.95"/>
+            <circle cx="17.4" cy="6.6" r="0.8" fill="white" opacity="0.95"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-btn social-tiktok" href="https://www.tiktok.com/@rz.dicas?_r=1&_t=ZS-943S1gdYs7g" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 3v7.2a3.8 3.8 0 1 0 3.8 3.8V9h2.4V6.2h-2.4V3H12z" fill="white"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Modal de produto -->
+  <div id="product-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" aria-label="Fechar">✕</button>
+      <div class="modal-body">
+        <div class="modal-main">
+          <img src="" alt="" class="modal-main-img">
+          <div class="modal-counter"></div>
+        </div>
+        <div class="modal-info">
+          <h2 id="modal-title"></h2>
+          <p class="modal-desc"></p>
+          <a class="buy-btn modal-buy" href="#" target="_blank" rel="noopener noreferrer">Comprar</a>
+        </div>
+      </div>
+      <div class="modal-thumbs" aria-hidden="false"></div>
+    </div>
+  </div>
+</body>
+</html>
